@@ -17,43 +17,43 @@
             whatsappNumero: "573157780990", // Número oficial con indicativo de Colombia (+57)
 
             // 1. COLORES Y RUTAS DE FOTOGRAFÍAS REALES
-            // Reemplaza `imagen: null` por la ruta de cada foto real (ej: "fotos/mocasin-siena-negro.jpg")
+            // Fotografías WebP en imagenes/1080x1350/.
             colores: [
                 {
                     id: "rojo",
                     nombre: "Rojo",
                     hex: "#B91C1C",
-                    imagen: "imagenes/1080x1350/mocasin-siena-rojo.jpg" // Fotografía real cargada
+                    imagen: "imagenes/1080x1350/3.webp" // Rojo
                 },
                 {
                     id: "negro",
                     nombre: "Negro",
                     hex: "#1C1917",
-                    imagen: "imagenes/1080x1350/mocasin-siena-negro.jpg" // <-- Pegar aquí ruta de foto real en Negro
+                    imagen: "imagenes/1080x1350/2.webp" // Negro
                 },
                 {
                     id: "beis",
                     nombre: "Beis",
                     hex: "#D6C3A5",
-                    imagen: "imagenes/1080x1350/mocasin-siena-beis.jpg" // <-- Pegar aquí ruta de foto real en Beis
+                    imagen: "imagenes/1080x1350/4.webp" // Beis
                 },
                 {
                     id: "azul",
                     nombre: "Azul",
                     hex: "#1E3A8A",
-                    imagen: "imagenes/1080x1350/mocasin-siena-azul.jpg" // <-- Pegar aquí ruta de foto real en Azul
+                    imagen: "imagenes/1080x1350/5.webp" // Azul
                 },
                 {
                     id: "gris",
                     nombre: "Gris",
                     hex: "#78716C",
-                    imagen: "imagenes/1080x1350/mocasin-siena-gris.jpg" // <-- Pegar aquí ruta de foto real en Gris
+                    imagen: "imagenes/1080x1350/18.webp" // Gris
                 },
                 {
                     id: "rosado",
                     nombre: "Rosado",
                     hex: "#E8A5B8",
-                    imagen: "imagenes/1080x1350/mocasin-siena-rosado.jpg" // <-- Pegar aquí ruta de foto real en Rosado
+                    imagen: "imagenes/1080x1350/19.webp" // Rosado
                 }
             ],
 
